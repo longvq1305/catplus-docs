@@ -8,6 +8,8 @@ on:
       - 'docs/CHUC_NANG.md'
       - 'docs/SUA_LOI_DONG_BO.md'
       - 'docs/BAO_CAO_NANG_CAP_TRO_GIANG_AI.md'
+      - 'docs/BAO_MAT_HE_THONG.md'
+      - 'docs/BAO_CAO_SINH_DE_THI_HSG_TINH_THCS.md'
       - 'docs/images/ai-hints/**'
       - 'docs/javascripts/mathjax.js'
       - 'mkdocs.yml'
