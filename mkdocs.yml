@@ -8,6 +8,7 @@ nav:
   - 'Nâng cấp Trợ giảng AI': BAO_CAO_NANG_CAP_TRO_GIANG_AI.md
   - 'Bảo mật hệ thống': BAO_MAT_HE_THONG.md
   - 'Bộ đề luyện thi HSG tỉnh THCS': BAO_CAO_SINH_DE_THI_HSG_TINH_THCS.md
+  - 'Xử lý ký tự NUL khi chấm bài': SUA_LOI_KY_TU_NUL_KET_QUA_CHAM.md
 
 theme:
   name: material
@@ -34,6 +35,7 @@ exclude_docs: |
   !/BAO_CAO_NANG_CAP_TRO_GIANG_AI.md
   !/BAO_MAT_HE_THONG.md
   !/BAO_CAO_SINH_DE_THI_HSG_TINH_THCS.md
+  !/SUA_LOI_KY_TU_NUL_KET_QUA_CHAM.md
   !/assets/
   !/assets/**
   !/images/
