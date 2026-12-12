@@ -9,6 +9,7 @@ nav:
   - 'Bảo mật hệ thống': BAO_MAT_HE_THONG.md
   - 'Bộ đề luyện thi HSG tỉnh THCS': BAO_CAO_SINH_DE_THI_HSG_TINH_THCS.md
   - 'Xử lý ký tự NUL khi chấm bài': SUA_LOI_KY_TU_NUL_KET_QUA_CHAM.md
+  - 'Sửa lỗi và hoàn thiện quản trị vận hành': SUA_LOI_QUAN_TRI_VAN_HANH.md
 
 theme:
   name: material
@@ -36,6 +37,7 @@ exclude_docs: |
   !/BAO_MAT_HE_THONG.md
   !/BAO_CAO_SINH_DE_THI_HSG_TINH_THCS.md
   !/SUA_LOI_KY_TU_NUL_KET_QUA_CHAM.md
+  !/SUA_LOI_QUAN_TRI_VAN_HANH.md
   !/assets/
   !/assets/**
   !/images/
